@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work — Sujal Rajput</title>
+  <meta name="description" content="Case studies by Sujal Rajput — AI Systems Engineer building production-ready ML systems and decision intelligence infrastructure.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html" class="nav__logo">Sujal Rajput</a>
+    <ul class="nav__links">
+      <li><a href="index.html" class="nav__link">Home</a></li>
+      <li><a href="about.html" class="nav__link">About</a></li>
+      <li><a href="projects.html" class="nav__link">Work</a></li>
+      <li><a href="blog.html" class="nav__link">Writing</a></li>
+      <li><a href="contact.html" class="nav__link">Contact</a></li>
+    </ul>
+    <div class="nav__right">
+      <button class="theme-toggle" aria-label="Toggle theme"></button>
+      <a href="contact.html" class="nav__cta">Start a conversation</a>
+      <button class="nav__burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav__mobile-panel">
+    <a href="index.html" class="nav__link">Home</a>
+    <a href="about.html" class="nav__link">About</a>
+    <a href="projects.html" class="nav__link">Work</a>
+    <a href="blog.html" class="nav__link">Writing</a>
+    <a href="contact.html" class="nav__link">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="phero">
+    <div class="wrap">
+      <p class="eyebrow mb-32" data-v>Case studies</p>
+      <h1 class="t-hero" data-v data-d="1">
+        Systems engineered<br>
+        for measurable<br>
+        <em class="accent">impact.</em>
+      </h1>
+      <p class="t-body-lg mt-40" style="max-width:640px;" data-v data-d="2">
+        Selected systems built across analytics and machine learning environments. Each project is structured around a real problem, a deliberate architectural approach, and quantifiable outcomes.
+      </p>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <!-- CASE STUDY 01 -->
+   <section id="travel" class="cs-section" style="padding:120px 0;">
+  <div class="wrap">
+
+    <div class="cs__head" data-v>
+      <div>
+        <div class="cs__num">Case Study 01</div>
+        <h2 class="cs__title">Dynamic Pricing & Personalized Recommendation System</h2>
+        <p class="cs__tagline">
+          Designing a modular ML architecture to optimize travel pricing and deliver context-aware user recommendations.
+        </p>
+      </div>
+    </div>
+
+    <div class="cs__body" data-v data-d="1">
+      <div>
+
+        <div class="cs-sec-lbl">Problem</div>
+        <p class="cs-sec-text">
+          Travel platforms face volatile pricing patterns influenced by demand shifts, seasonality, booking windows, and user behavior. Static pricing models failed to capture real-time demand signals, while generic recommendation engines lacked personalization depth. The challenge was to design a unified system capable of adapting pricing dynamically while simultaneously delivering personalized recommendations at scale.
+        </p>
+
+        <div class="cs-sec-lbl">System Approach</div>
+        <p class="cs-sec-text">
+          Built a modular machine learning architecture separating pricing prediction and recommendation logic while sharing a unified feature engineering layer. The system captured temporal, behavioral, and contextual features to generate price forecasts and personalized ranking outputs. Emphasis was placed on scalability, modular retraining capability, and performance consistency across demand fluctuations.
+        </p>
+
+        <div class="cs-sec-lbl">Architecture</div>
+        <div class="cs-arch">
+          <div class="cs-arch-item">Data ingestion pipeline integrating booking history, seasonal signals, and user interaction logs.</div>
+          <div class="cs-arch-item">Feature engineering module generating temporal, demand elasticity, and behavioral embeddings.</div>
+          <div class="cs-arch-item">Dynamic pricing model using regression-based optimization for price sensitivity prediction.</div>
+          <div class="cs-arch-item">Personalized recommendation layer leveraging ranking algorithms and similarity scoring.</div>
+          <div class="cs-arch-item">Evaluation framework tracking RMSE, ranking precision, and revenue uplift simulations.</div>
+        </div>
+
+        <div class="cs-sec-lbl">Results</div>
+        <p class="cs-sec-text">
+          Improved simulated revenue performance through adaptive pricing adjustments. Increased recommendation relevance using behavioral segmentation. The modular design enabled faster experimentation cycles and simplified model retraining workflows. System readiness allowed transition toward real-time inference deployment.
+        </p>
+
+        <div class="cs-sec-lbl">Lessons Learned</div>
+        <p class="cs-sec-text">
+          Dynamic pricing cannot function effectively without strong feature engineering discipline. Recommendation accuracy improves significantly when contextual demand signals are integrated. Architectural modularity ensures that pricing and personalization systems evolve independently without introducing systemic instability.
+        </p>
+
+      </div>
+
+      <div class="cs-sidebar">
+        <div class="cs-sb">
+          <div class="cs-sb-title">Stack</div>
+          <div class="cs-stack">
+            <span class="stk">Python</span>
+            <span class="stk">Scikit-learn</span>
+            <span class="stk">Pandas</span>
+            <span class="stk">NumPy</span>
+            <span class="stk">XGBoost</span>
+          </div>
+        </div>
+
+        <div class="cs-sb">
+          <div class="cs-sb-title">Focus</div>
+          <p class="cs-sb-text">
+            Dynamic Pricing · Personalization · Feature Engineering · Revenue Optimization · Modular ML Design
+          </p>
+        </div>
+
+        <div class="cs-sb">
+          <div class="cs-sb-title">Core Metrics</div>
+          <p class="cs-sb-text">
+            RMSE Reduction · Ranking Precision Improvement · Simulated Revenue Lift
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+  <section id="churn" class="cs-section" style="padding:120px 0;">
+    <div class="wrap">
+
+      <div class="cs__head" data-v>
+        <div>
+          <div class="cs__num">Case Study 02</div>
+          <h2 class="cs__title">Customer Churn Prediction System</h2>
+          <p class="cs__tagline">
+            Early risk detection pipeline designed to convert raw customer behavior into retention signals.
+          </p>
+        </div>
+      </div>
+
+      <div class="cs__body" data-v data-d="1">
+        <div>
+
+          <div class="cs-sec-lbl">Problem</div>
+          <p class="cs-sec-text">
+            The organization lacked a structured method to identify high-risk customers before churn. Decisions were reactive, based on lagging indicators, resulting in lost retention opportunities and inefficient marketing spend.
+          </p>
+
+          <div class="cs-sec-lbl">System Approach</div>
+          <p class="cs-sec-text">
+            Framed churn as a supervised classification problem. Focused heavily on feature engineering — tenure, behavioral frequency, engagement deltas, and derived interaction variables. Addressed class imbalance using SMOTE and evaluated models across multiple thresholds to optimize recall without sacrificing business precision.
+          </p>
+
+          <div class="cs-sec-lbl">Architecture</div>
+          <div class="cs-arch">
+            <div class="cs-arch-item">Data ingestion and preprocessing in Python (Pandas, NumPy).</div>
+            <div class="cs-arch-item">Feature scaling and transformation pipeline with reproducible workflow.</div>
+            <div class="cs-arch-item">Model experimentation across Logistic Regression, Random Forest, Gradient Boosting, and XGBoost.</div>
+            <div class="cs-arch-item">Evaluation via Accuracy, Precision, Recall, F1-score, ROC-AUC.</div>
+            <div class="cs-arch-item">Cross-validation and hyperparameter tuning using GridSearch and RandomizedSearch.</div>
+          </div>
+
+          <div class="cs-sec-lbl">Results</div>
+          <p class="cs-sec-text">
+            Improved recall for high-risk customers while maintaining stable precision. Delivered interpretable risk segments for retention targeting and structured output ready for integration into CRM workflows.
+          </p>
+
+          <div class="cs-sec-lbl">Lessons Learned</div>
+          <p class="cs-sec-text">
+            Model performance alone is insufficient. Clear threshold strategy and business alignment define real value. Feature design had a larger impact than algorithm selection.
+          </p>
+
+        </div>
+
+        <div class="cs-sidebar">
+          <div class="cs-sb">
+            <div class="cs-sb-title">Stack</div>
+            <div class="cs-stack">
+              <span class="stk">Python</span>
+              <span class="stk">Scikit-learn</span>
+              <span class="stk">XGBoost</span>
+              <span class="stk">SMOTE</span>
+              <span class="stk">Pandas</span>
+              <span class="stk">NumPy</span>
+            </div>
+          </div>
+
+          <div class="cs-sb">
+            <div class="cs-sb-title">Focus</div>
+            <p class="cs-sb-text">Feature Engineering · Model Optimization · Decision Threshold Design</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <!-- CASE STUDY 02 -->
+   <section id="scheduler" class="cs-section" style="padding:120px 0;">
+  <div class="wrap">
+
+    <div class="cs__head" data-v>
+      <div>
+        <div class="cs__num">Case Study 03</div>
+        <h2 class="cs__title">Real-Time Inference & Retraining Scheduler</h2>
+        <p class="cs__tagline">
+          Designing a lifecycle-aware ML system where inference outputs continuously improve future model performance.
+        </p>
+      </div>
+    </div>
+
+    <div class="cs__body" data-v data-d="1">
+      <div>
+
+        <div class="cs-sec-lbl">Problem</div>
+        <p class="cs-sec-text">
+          Traditional ML deployments operate in static cycles — models are trained, deployed, and left untouched until performance visibly degrades. Real-time inference systems generate valuable prediction outputs, yet these outputs are rarely captured systematically for retraining. This results in model drift, delayed optimization cycles, and reduced long-term performance stability.
+        </p>
+
+        <div class="cs-sec-lbl">System Approach</div>
+        <p class="cs-sec-text">
+          Designed an inference scheduling architecture where every real-time prediction is logged, validated, and stored for structured retraining. Built a workflow layer that automates periodic retraining triggers based on data thresholds, time intervals, or drift signals. The objective was to create a self-improving system rather than a static deployed model.
+        </p>
+
+        <div class="cs-sec-lbl">Architecture</div>
+        <div class="cs-arch">
+          <div class="cs-arch-item">Real-time inference API capturing prediction inputs and outputs.</div>
+          <div class="cs-arch-item">Prediction logging layer storing structured inference metadata.</div>
+          <div class="cs-arch-item">Drift detection mechanism monitoring distribution shifts.</div>
+          <div class="cs-arch-item">Automated retraining scheduler triggered by performance or time thresholds.</div>
+          <div class="cs-arch-item">Model versioning and evaluation pipeline before redeployment.</div>
+        </div>
+
+        <div class="cs-sec-lbl">Results</div>
+        <p class="cs-sec-text">
+          Reduced manual retraining intervention and improved lifecycle efficiency. Enabled continuous performance monitoring and faster adaptation to changing data patterns. The modular scheduler design improved operational reliability and supported scalable deployment environments.
+        </p>
+
+        <div class="cs-sec-lbl">Lessons Learned</div>
+        <p class="cs-sec-text">
+          ML systems should be treated as evolving infrastructure rather than static models. Capturing inference outputs is critical for closing the feedback loop. Lifecycle automation reduces long-term maintenance burden and ensures sustained performance alignment.
+        </p>
+
+      </div>
+
+      <div class="cs-sidebar">
+        <div class="cs-sb">
+          <div class="cs-sb-title">Stack</div>
+          <div class="cs-stack">
+            <span class="stk">Python</span>
+            <span class="stk">FastAPI</span>
+            <span class="stk">Pipeline Design</span>
+            <span class="stk">Model Monitoring</span>
+            <span class="stk">Workflow Automation</span>
+          </div>
+        </div>
+
+        <div class="cs-sb">
+          <div class="cs-sb-title">Focus</div>
+          <p class="cs-sb-text">
+            Model Lifecycle · Drift Detection · Retraining Automation · Inference Logging · System Scalability
+          </p>
+        </div>
+
+        <div class="cs-sb">
+          <div class="cs-sb-title">Core Impact</div>
+          <p class="cs-sb-text">
+            Reduced Performance Degradation · Automated Model Updates · Improved System Reliability
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+  <section id="pipeline" class="cs-section" style="padding:120px 0;">
+    <div class="wrap">
+
+      <div class="cs__head" data-v>
+        <div>
+          <div class="cs__num">Case Study 04</div>
+          <h2 class="cs__title">Structured ML Data Pipeline</h2>
+          <p class="cs__tagline">
+            Converting static datasets into repeatable, production-ready ML workflows.
+          </p>
+        </div>
+      </div>
+
+      <div class="cs__body" data-v data-d="1">
+        <div>
+
+          <div class="cs-sec-lbl">Problem</div>
+          <p class="cs-sec-text">
+            Manual preprocessing and inconsistent experimentation created reproducibility issues. Model results varied depending on execution environment and preprocessing order.
+          </p>
+
+          <div class="cs-sec-lbl">System Approach</div>
+          <p class="cs-sec-text">
+            Designed a modular pipeline separating ingestion, preprocessing, feature transformation, training, and evaluation stages. Ensured deterministic behavior and consistent data splits across experiments.
+          </p>
+
+          <div class="cs-sec-lbl">Architecture</div>
+          <div class="cs-arch">
+            <div class="cs-arch-item">Data validation and cleaning stage.</div>
+            <div class="cs-arch-item">Feature engineering module with reusable transformations.</div>
+            <div class="cs-arch-item">Model training pipeline with configurable hyperparameters.</div>
+            <div class="cs-arch-item">Evaluation output standardized for comparison across runs.</div>
+          </div>
+
+          <div class="cs-sec-lbl">Results</div>
+          <p class="cs-sec-text">
+            Reduced experimentation friction and improved reproducibility. Enabled structured comparison across models and supported faster iteration cycles.
+          </p>
+
+          <div class="cs-sec-lbl">Lessons Learned</div>
+          <p class="cs-sec-text">
+            Discipline in pipeline design reduces downstream technical debt. System structure matters more than incremental model gains.
+          </p>
+
+        </div>
+
+        <div class="cs-sidebar">
+          <div class="cs-sb">
+            <div class="cs-sb-title">Stack</div>
+            <div class="cs-stack">
+              <span class="stk">Python</span>
+              <span class="stk">SQL</span>
+              <span class="stk">Scikit-learn</span>
+              <span class="stk">Pandas</span>
+            </div>
+          </div>
+
+          <div class="cs-sb">
+            <div class="cs-sb-title">Focus</div>
+            <p class="cs-sb-text">Reproducibility · Pipeline Modularity · Evaluation Consistency</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <!-- CASE STUDY 03 -->
+  <section id="analytics" class="cs-section" style="padding:120px 0 160px;">
+    <div class="wrap">
+
+      <div class="cs__head" data-v>
+        <div>
+          <div class="cs__num">Case Study 05</div>
+          <h2 class="cs__title">Decision Analytics Framework</h2>
+          <p class="cs__tagline">
+            Transforming operational datasets into structured business intelligence.
+          </p>
+        </div>
+      </div>
+
+      <div class="cs__body" data-v data-d="1">
+        <div>
+
+          <div class="cs-sec-lbl">Problem</div>
+          <p class="cs-sec-text">
+            Raw operational data existed but lacked structured modeling. Decision-makers relied on fragmented reports without predictive insight.
+          </p>
+
+          <div class="cs-sec-lbl">System Approach</div>
+          <p class="cs-sec-text">
+            Applied regression and clustering models to uncover behavioral segments and predictive relationships. Integrated statistical findings into actionable dashboards.
+          </p>
+
+          <div class="cs-sec-lbl">Architecture</div>
+          <div class="cs-arch">
+            <div class="cs-arch-item">Data preprocessing and normalization.</div>
+            <div class="cs-arch-item">Clustering for segment discovery.</div>
+            <div class="cs-arch-item">Regression modeling for forecasting patterns.</div>
+            <div class="cs-arch-item">Interpretation layer aligning outputs with business metrics.</div>
+          </div>
+
+          <div class="cs-sec-lbl">Results</div>
+          <p class="cs-sec-text">
+            Delivered interpretable insights supporting strategic planning and optimization decisions.
+          </p>
+
+          <div class="cs-sec-lbl">Lessons Learned</div>
+          <p class="cs-sec-text">
+            Analytics becomes intelligence only when outputs are translated into decision language stakeholders understand.
+          </p>
+
+        </div>
+
+        <div class="cs-sidebar">
+          <div class="cs-sb">
+            <div class="cs-sb-title">Stack</div>
+            <div class="cs-stack">
+              <span class="stk">Python</span>
+              <span class="stk">SQL</span>
+              <span class="stk">Regression</span>
+              <span class="stk">Clustering</span>
+            </div>
+          </div>
+
+          <div class="cs-sb">
+            <div class="cs-sb-title">Focus</div>
+            <p class="cs-sb-text">Data Modeling · Insight Translation · Business Alignment</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot__inner">
+        <div>
+          <div class="foot__brand">Sujal Rajput</div>
+          <div class="foot__copy">AI Systems Engineer · Building decision intelligence.</div>
+        </div>
+        <nav class="foot__links">
+          <a href="about.html">About</a>
+          <a href="projects.html">Work</a>
+          <a href="blog.html">Writing</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>From Raw Data to Decision Intelligence — Sujal Rajput</title>
+  <meta name="description" content="A practical walkthrough of how raw operational data becomes decision intelligence — and where most ML systems quietly break.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html" class="nav__logo">Sujal Rajput</a>
+    <ul class="nav__links">
+      <li><a href="index.html" class="nav__link">Home</a></li>
+      <li><a href="about.html" class="nav__link">About</a></li>
+      <li><a href="projects.html" class="nav__link">Work</a></li>
+      <li><a href="blog.html" class="nav__link">Writing</a></li>
+      <li><a href="contact.html" class="nav__link">Contact</a></li>
+    </ul>
+    <div class="nav__right">
+      <button class="theme-toggle" aria-label="Toggle theme"></button>
+      <a href="contact.html" class="nav__cta">Work with me</a>
+      <button class="nav__burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav__mobile-panel">
+    <a href="index.html" class="nav__link">Home</a>
+    <a href="about.html" class="nav__link">About</a>
+    <a href="projects.html" class="nav__link">Work</a>
+    <a href="blog.html" class="nav__link">Writing</a>
+    <a href="contact.html" class="nav__link">Contact</a>
+  </div>
+
+  <section class="post-hero">
+    <div class="wrap">
+      <a href="blog.html" class="back"><span class="back__arr">←</span> All writing</a>
+      <div class="post-cat">Data Engineering · Systems</div>
+      <h1 class="post-title">
+        From Raw Data to<br>
+        Decision Intelligence
+      </h1>
+      <p class="post-sub">
+        Data does not create impact by itself. The transformation from raw events to trusted decisions is long, structured, and frequently misunderstood.
+      </p>
+      <div class="post-meta-row">
+        <span>August 22, 2024</span>
+        <span class="post-meta-sep"></span>
+        <span>7 min read</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="post-body">
+    <div class="wrap">
+      <article class="post-content">
+
+        <p>
+          The phrase “data-driven” is often used as shorthand for maturity. In reality, data alone does nothing. Impact emerges from structured transformation — from raw signals to modeled representations to decisions embedded inside workflows.
+        </p>
+
+        <p>
+          The distance between “we have data” and “we make better decisions” is where most of the real engineering work lives.
+        </p>
+
+        <h2>Stage 1: Signal capture</h2>
+
+        <p>
+          Everything begins with events. A transaction completes. A user clicks. A record updates. These events are logged, stored, and retained — often optimized for throughput, not meaning.
+        </p>
+
+        <p>
+          Instrumentation decisions made early constrain downstream intelligence for years. Missing fields, inconsistent identifiers, and weak schema governance are expensive to correct later.
+        </p>
+
+        <blockquote>
+          <p>
+            Data quality problems rarely begin in modeling. They begin at capture.
+          </p>
+        </blockquote>
+
+        <h2>Stage 2: Transformation and modeling</h2>
+
+        <p>
+          Raw events must be cleaned, normalized, enriched, and semantically structured. At this stage, definitions matter. What exactly counts as a “session”? What qualifies as “active”? Small definitional inconsistencies compound across reports and models.
+        </p>
+
+        <p>
+          Treating transformations as code — version-controlled, tested, documented — reduces ambiguity and aligns analytics with engineering discipline.
+        </p>
+
+        <h2>Stage 3: Feature engineering</h2>
+
+        <p>
+          Feature engineering bridges domain understanding and statistical modeling. Good features encode behavior patterns that correlate with outcomes. Poor features inject noise.
+        </p>
+
+        <p>
+          Feature lineage should be traceable. If a model prediction cannot be explained through feature logic, trust deteriorates quickly.
+        </p>
+
+        <h2>Stage 4: Modeling</h2>
+
+        <p>
+          Modeling translates engineered signals into probabilistic forecasts. At this stage, performance metrics guide iteration — but metrics must align with decisions.
+        </p>
+
+        <p>
+          A high ROC-AUC is meaningless if threshold selection does not reflect operational constraints.
+        </p>
+
+        <h2>Stage 5: Decision integration</h2>
+
+        <p>
+          The final step is rarely technical. It is organizational. Predictions must surface in the exact location where decisions occur — dashboards, CRM systems, workflows, APIs.
+        </p>
+
+        <p>
+          If the output requires manual interpretation or context switching, adoption declines.
+        </p>
+
+        <h2>Closing thought</h2>
+
+        <p>
+          Decision intelligence is not a model. It is a pipeline.
+        </p>
+
+        <p>
+          When each stage — capture, transformation, feature engineering, modeling, and integration — is designed intentionally, raw data becomes a strategic asset rather than an unused resource.
+        </p>
+
+      </article>
+      <div class="post-nav">
+        <a href="blog-post-2.html" class="back"><span class="back__arr">←</span> Previous</a>
+        <a href="blog.html" class="btn btn-border">All writing</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot__inner">
+        <div>
+          <div class="foot__brand">Sujal Rajput</div>
+          <div class="foot__copy">AI Systems Engineer · Building decision intelligence.</div>
+        </div>
+        <nav class="foot__links">
+          <a href="about.html">About</a>
+          <a href="projects.html">Work</a>
+          <a href="blog.html">Writing</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

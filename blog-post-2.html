@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Designing AI Systems That Actually Ship — Sujal Rajput</title>
+  <meta name="description" content="A decision-first framework for designing AI systems that survive real-world constraints and deliver measurable impact.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html" class="nav__logo">Sujal Rajput</a>
+    <ul class="nav__links">
+      <li><a href="index.html" class="nav__link">Home</a></li>
+      <li><a href="about.html" class="nav__link">About</a></li>
+      <li><a href="projects.html" class="nav__link">Work</a></li>
+      <li><a href="blog.html" class="nav__link">Writing</a></li>
+      <li><a href="contact.html" class="nav__link">Contact</a></li>
+    </ul>
+    <div class="nav__right">
+      <button class="theme-toggle" aria-label="Toggle theme"></button>
+      <a href="contact.html" class="nav__cta">Work with me</a>
+      <button class="nav__burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav__mobile-panel">
+    <a href="index.html" class="nav__link">Home</a>
+    <a href="about.html" class="nav__link">About</a>
+    <a href="projects.html" class="nav__link">Work</a>
+    <a href="blog.html" class="nav__link">Writing</a>
+    <a href="contact.html" class="nav__link">Contact</a>
+  </div>
+
+  <section class="post-hero">
+    <div class="wrap">
+      <a href="blog.html" class="back"><span class="back__arr">←</span> All writing</a>
+      <div class="post-cat">System Design · Applied AI</div>
+      <h1 class="post-title">
+        Designing AI Systems<br>
+        That Actually Ship
+      </h1>
+      <p class="post-sub">
+        Most machine learning projects fail not because the model is weak — but because the surrounding system was never designed for real decisions.
+      </p>
+      <div class="post-meta-row">
+        <span>October 3, 2024</span>
+        <span class="post-meta-sep"></span>
+        <span>11 min read</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="post-body">
+    <div class="wrap">
+      <article class="post-content">
+
+        <p>
+          There is a recurring pattern in applied AI: strong offline metrics, stakeholder excitement, a deployment milestone — followed by minimal measurable impact months later.
+        </p>
+
+        <p>
+          The issue is rarely model quality. It is almost always system design.
+        </p>
+
+        <h2>The deployment gap</h2>
+
+        <p>
+          I define the deployment gap as the distance between “the model produces accurate predictions” and “someone changes behavior because of those predictions.”
+        </p>
+
+        <p>
+          That gap includes:
+        </p>
+
+        <ul>
+          <li><strong>Trust gap:</strong> Predictions without transparency are ignored.</li>
+          <li><strong>Workflow gap:</strong> Insights that don’t surface in the right context are unused.</li>
+          <li><strong>Incentive gap:</strong> Acting on the model must be easier than ignoring it.</li>
+          <li><strong>Latency gap:</strong> Predictions delivered too late are worthless.</li>
+        </ul>
+
+        <p>
+          None of these problems are solved by improving model accuracy by two percentage points.
+        </p>
+
+        <blockquote>
+          <p>
+            The model is a component. The system is the product.
+          </p>
+        </blockquote>
+
+        <h2>Start with the decision</h2>
+
+        <p>
+          The correct starting point for any ML initiative is not data. It is the decision.
+        </p>
+
+        <p>
+          Ask:
+        </p>
+
+        <ul>
+          <li>Who makes the decision?</li>
+          <li>When is it made?</li>
+          <li>What information do they currently use?</li>
+          <li>What would cause them to act differently?</li>
+        </ul>
+
+        <p>
+          When the decision surface is clear, the data and model requirements become constraints rather than guesses.
+        </p>
+
+        <h2>Minimum viable decision surface</h2>
+
+        <p>
+          Before building complex infrastructure, define the smallest intervention that would create measurable value if predictions were perfect.
+        </p>
+
+        <p>
+          This forces clarity. It removes unnecessary architectural complexity. It aligns stakeholders early.
+        </p>
+
+        <h2>Feedback loops are not optional</h2>
+
+        <p>
+          A deployed model without a feedback mechanism is a degrading asset. Systems must be designed with retraining triggers, monitoring pipelines, and measurable decision-level KPIs from day one.
+        </p>
+
+        <p>
+          Deployment is not the end of the project. It is the beginning of iteration.
+        </p>
+
+        <h2>Closing thought</h2>
+
+        <p>
+          The difference between a model demo and a production AI system is not code volume. It is systems thinking.
+        </p>
+
+        <p>
+          When AI is treated as infrastructure rather than experimentation, impact becomes measurable — and sustainable.
+        </p>
+
+      </article>
+      <div class="post-nav">
+        <a href="blog-post-1.html" class="back"><span class="back__arr">←</span> Previous</a>
+        <a href="blog.html" class="btn btn-border">All writing</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot__inner">
+        <div>
+          <div class="foot__brand">Sujal Rajput</div>
+          <div class="foot__copy">AI Systems Engineer · Building decision intelligence.</div>
+        </div>
+        <nav class="foot__links">
+          <a href="about.html">About</a>
+          <a href="projects.html">Work</a>
+          <a href="blog.html">Writing</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

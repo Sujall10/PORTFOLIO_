@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Training–Serving Skew: Why Production Models Quietly Fail — Sujal Rajput</title>
+  <meta name="description" content="An in-depth look at training–serving skew, feature drift, and why production ML systems fail silently without proper architectural safeguards.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html" class="nav__logo">Sujal Rajput</a>
+    <ul class="nav__links">
+      <li><a href="index.html" class="nav__link">Home</a></li>
+      <li><a href="about.html" class="nav__link">About</a></li>
+      <li><a href="projects.html" class="nav__link">Work</a></li>
+      <li><a href="blog.html" class="nav__link">Writing</a></li>
+      <li><a href="contact.html" class="nav__link">Contact</a></li>
+    </ul>
+    <div class="nav__right">
+      <button class="theme-toggle" aria-label="Toggle theme"></button>
+      <a href="contact.html" class="nav__cta">Work with me</a>
+      <button class="nav__burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav__mobile-panel">
+    <a href="index.html" class="nav__link">Home</a>
+    <a href="about.html" class="nav__link">About</a>
+    <a href="projects.html" class="nav__link">Work</a>
+    <a href="blog.html" class="nav__link">Writing</a>
+    <a href="contact.html" class="nav__link">Contact</a>
+  </div>
+
+  <section class="post-hero">
+    <div class="wrap">
+      <a href="blog.html" class="back"><span class="back__arr">←</span> All writing</a>
+      <div class="post-cat">MLOps · Systems</div>
+      <h1 class="post-title">
+        Training–Serving Skew:<br>
+        Why Production Models Quietly Fail
+      </h1>
+      <p class="post-sub">
+        Offline metrics look strong. The deployment goes live. Weeks later, impact declines — and nothing in your monitoring clearly explains why.
+      </p>
+      <div class="post-meta-row">
+        <span>November 14, 2024</span>
+        <span class="post-meta-sep"></span>
+        <span>8 min read</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="post-body">
+    <div class="wrap">
+      <article class="post-content">
+
+        <p>
+          Training–serving skew describes a fundamental architectural problem: the world your model was trained on is not identical to the world it operates in. That difference can be subtle — a slightly different feature computation, a shift in data freshness, or a mismatch in population — but its impact compounds over time.
+        </p>
+
+        <p>
+          Most production failures are not dramatic crashes. They are quiet degradations. The model continues returning predictions. Dashboards remain green. Yet decision quality erodes slowly, and no single alert fires loudly enough to trigger investigation.
+        </p>
+
+        <h2>Types of training–serving skew</h2>
+
+        <p>
+          <strong>Feature computation skew</strong> occurs when the logic used to generate features during training differs from the logic at inference time. Even small inconsistencies in aggregation windows, missing value handling, or rounding rules can introduce systemic bias.
+        </p>
+
+        <p>
+          <strong>Data freshness skew</strong> emerges when training data lags behind the evolving environment. Market conditions shift. User behavior changes. The model remains static.
+        </p>
+
+        <p>
+          <strong>Population skew</strong> appears when the serving environment exposes the model to user segments that were underrepresented in the training distribution.
+        </p>
+
+        <p>
+          <strong>Label leakage</strong> is skew in reverse: features available during training encode information that will not be available at prediction time. Offline metrics inflate artificially — until deployment corrects the illusion.
+        </p>
+
+        <blockquote>
+          <p>
+            The most dangerous skew is the one you don’t measure. Invisible drift compounds faster than visible errors.
+          </p>
+        </blockquote>
+
+        <h2>Why monitoring often misses it</h2>
+
+        <p>
+          Standard monitoring focuses on prediction distributions and sometimes feature drift. This approach assumes skew manifests as statistical deviation. But computation skew may preserve distribution shape while altering semantics.
+        </p>
+
+        <p>
+          Monitoring catches anomalies in numbers. It does not automatically detect differences in meaning.
+        </p>
+
+        <h2>Designing against skew</h2>
+
+        <p>
+          Mitigation is architectural, not reactive:
+        </p>
+
+        <ul>
+          <li>Use a single shared feature definition for training and serving.</li>
+          <li>Version feature pipelines explicitly.</li>
+          <li>Implement shadow deployments before full rollout.</li>
+          <li>Track decision-level metrics, not only model-level metrics.</li>
+        </ul>
+
+        <p>
+          Production ML is not about maximizing AUC in isolation. It is about maintaining alignment between data, infrastructure, and decisions over time.
+        </p>
+
+        <h2>Closing thought</h2>
+
+        <p>
+          If your model’s reliability depends on assumptions about the environment, those assumptions must be encoded in your architecture — not left implicit in notebooks.
+        </p>
+
+        <p>
+          Training–serving skew is rarely a modeling problem. It is almost always a systems problem.
+        </p>
+
+      </article>
+      <div class="post-nav">
+        <a href="blog.html" class="btn btn-border">All writing</a>
+        <a href="blog-post-2.html" class="back"><span class="back__arr"></span> Next</a>
+        
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot__inner">
+        <div>
+          <div class="foot__brand">Sujal Rajput</div>
+          <div class="foot__copy">AI Systems Engineer · Building decision intelligence.</div>
+        </div>
+        <nav class="foot__links">
+          <a href="about.html">About</a>
+          <a href="projects.html">Work</a>
+          <a href="blog.html">Writing</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
